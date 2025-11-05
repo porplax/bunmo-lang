@@ -1,0 +1,10 @@
+[project]
+name = "bunmo-lang"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "llvmlite>=0.45.1",
+    "rich>=14.2.0",
+]
